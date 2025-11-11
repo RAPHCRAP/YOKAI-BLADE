@@ -1,0 +1,15 @@
+# Ignore Visual Studio cache and temp files
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore system files
+Thumbs.db
+*.log
